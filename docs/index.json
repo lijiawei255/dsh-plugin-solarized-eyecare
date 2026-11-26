@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Solarized eye-care plugin index",
+    "zh": "Solarized 护眼主题插件索引"
+  },
+  "plugins": [
+    {
+      "name": "@lijiawei255/dsh-plugin-solarized-eyecare",
+      "title": {
+        "en": "Solarized eye-care",
+        "zh": "Solarized 护眼主题"
+      },
+      "description": {
+        "en": "Repaints the whole app in the Solarized palette, with higher-contrast text, borders and state colors tuned for long screen sessions in a bright room. Works in both the Desktop app and the Web GUI. Your Appearance setting in Settings → General still decides the mode: pick Dark and the matching Solarized Dark palette applies, and System follows the OS. The palette is painted only while this plugin is enabled; turn it off in Plugins to return to the built-in colors.",
+        "zh": "为整个应用换上 Solarized 配色，并提高了文字、边框和状态色的对比度，适合在明亮环境下长时间使用，桌面版（Desktop app）与 Web GUI 通用。「设置 → 通用设置 → 外观」仍决定模式：切到深色会自动换成对应的 Solarized 深色配色，选「跟随系统」则随系统切换。只有启用本插件时才套用这套配色，在「插件」页关掉即可恢复内置配色。"
+      },
+      "icon": "icons/dsh-plugin-solarized-eyecare.svg",
+      "author": "Jiawei Li",
+      "homepage": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare",
+      "repository": {
+        "url": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795719736,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare.git",
+            "commit": "95f82aa3cac98c70d0598667d2fe59c65fb5992e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
