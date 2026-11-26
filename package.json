@@ -1,0 +1,59 @@
+{
+  "name": "@lijiawei255/dsh-plugin-solarized-eyecare",
+  "version": "1.0.0",
+  "description": "Solarized eye-care palette for DeepSeek Harness (Desktop app and Web GUI), with higher-contrast tuning and automatic light/dark matching.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jiawei Li",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lijiawei255/dsh-plugin-solarized-eyecare.git"
+  },
+  "homepage": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare#readme",
+  "bugs": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/issues",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "solarized",
+    "theme",
+    "eye-care",
+    "color-scheme"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "scripts": {
+    "build": "node design/generate.mjs",
+    "check": "node design/generate.mjs && git diff --exit-code -- client.js design/tokens.json design/palette.json"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "NOTICE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

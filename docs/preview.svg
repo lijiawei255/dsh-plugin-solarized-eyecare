@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Solarized light and dark app windows with the Solarized palette">
+  <defs>
+    <clipPath id="pv-light-card"><rect x="32" y="30" width="272" height="200" rx="14"/></clipPath>
+    <clipPath id="pv-dark-card"><rect x="336" y="30" width="272" height="200" rx="14"/></clipPath>
+  </defs>
+
+  <!-- Solarized light window -->
+  <g>
+    <rect x="32" y="30" width="272" height="200" rx="14" fill="#fdf6e3" stroke="#cfd1c4" stroke-width="1"/>
+    <g clip-path="url(#pv-light-card)">
+      <rect x="32" y="30" width="66" height="200" fill="#f6efdb"/>
+      <circle cx="65" cy="58" r="9" fill="#1a6ea0"/>
+      <circle cx="65" cy="58" r="3.6" fill="#cfe8f5"/>
+      <rect x="48" y="80" width="34" height="5" rx="2.5" fill="#bdb8a3"/>
+      <rect x="48" y="92" width="26" height="5" rx="2.5" fill="#bdb8a3"/>
+      <rect x="48" y="104" width="30" height="5" rx="2.5" fill="#bdb8a3"/>
+    </g>
+    <path d="M98 30 V230" stroke="#e4e2d2" stroke-width="1"/>
+    <rect x="114" y="50" width="126" height="8" rx="4" fill="#3b555d"/>
+    <rect x="114" y="66" width="88" height="5" rx="2.5" fill="#576c74"/>
+    <rect x="114" y="82" width="166" height="46" rx="10" fill="#eee8d5"/>
+    <rect x="124" y="92" width="64" height="5" rx="2.5" fill="#005ca3"/>
+    <rect x="124" y="102" width="96" height="5" rx="2.5" fill="#567000"/>
+    <rect x="124" y="112" width="52" height="5" rx="2.5" fill="#a04a10"/>
+    <rect x="196" y="140" width="84" height="20" rx="10" fill="#eee8d5"/>
+    <rect x="208" y="147.5" width="56" height="5" rx="2.5" fill="#576c74"/>
+    <rect x="114" y="170" width="154" height="26" rx="13" fill="#fdf9ee" stroke="#cfd1c4" stroke-width="1"/>
+    <rect x="126" y="180.5" width="64" height="5" rx="2.5" fill="#5d787e"/>
+    <circle cx="282" cy="183" r="11" fill="#1a6ea0"/>
+    <path d="M279 178 L287.5 183 L279 188 Z" fill="#fdf6e3"/>
+  </g>
+
+  <!-- Solarized dark window -->
+  <g>
+    <rect x="336" y="30" width="272" height="200" rx="14" fill="#002b36" stroke="#17424c" stroke-width="1"/>
+    <g clip-path="url(#pv-dark-card)">
+      <rect x="336" y="30" width="66" height="200" fill="#03303a"/>
+      <circle cx="369" cy="58" r="9" fill="#2f8ab8"/>
+      <circle cx="369" cy="58" r="3.6" fill="#cfe8f5"/>
+      <rect x="352" y="80" width="34" height="5" rx="2.5" fill="#4c6a70"/>
+      <rect x="352" y="92" width="26" height="5" rx="2.5" fill="#4c6a70"/>
+      <rect x="352" y="104" width="30" height="5" rx="2.5" fill="#4c6a70"/>
+    </g>
+    <path d="M402 30 V230" stroke="#1c4149" stroke-width="1"/>
+    <rect x="418" y="50" width="126" height="8" rx="4" fill="#aeb9b1"/>
+    <rect x="418" y="66" width="88" height="5" rx="2.5" fill="#8fa4a0"/>
+    <rect x="418" y="82" width="166" height="46" rx="10" fill="#073642"/>
+    <rect x="428" y="92" width="64" height="5" rx="2.5" fill="#62b3fa"/>
+    <rect x="428" y="102" width="96" height="5" rx="2.5" fill="#a3b74e"/>
+    <rect x="428" y="112" width="52" height="5" rx="2.5" fill="#ed8b5c"/>
+    <rect x="500" y="140" width="84" height="20" rx="10" fill="#10414e"/>
+    <rect x="512" y="147.5" width="56" height="5" rx="2.5" fill="#8fa4a0"/>
+    <rect x="418" y="170" width="154" height="26" rx="13" fill="#0d3d49" stroke="#1c4149" stroke-width="1"/>
+    <rect x="430" y="180.5" width="64" height="5" rx="2.5" fill="#7d958f"/>
+    <circle cx="586" cy="183" r="11" fill="#2f8ab8"/>
+    <path d="M583 178 L591.5 183 L583 188 Z" fill="#f2ecd9"/>
+  </g>
+
+  <!-- The palette: the eight bases, then the eight accents -->
+  <g stroke="#93a1a1" stroke-width="0.75">
+    <rect x="84" y="256" width="22" height="22" rx="6" fill="#fdf6e3"/>
+    <rect x="114" y="256" width="22" height="22" rx="6" fill="#eee8d5"/>
+    <rect x="144" y="256" width="22" height="22" rx="6" fill="#93a1a1"/>
+    <rect x="174" y="256" width="22" height="22" rx="6" fill="#839496"/>
+    <rect x="204" y="256" width="22" height="22" rx="6" fill="#657b83"/>
+    <rect x="234" y="256" width="22" height="22" rx="6" fill="#586e75"/>
+    <rect x="264" y="256" width="22" height="22" rx="6" fill="#073642"/>
+    <rect x="294" y="256" width="22" height="22" rx="6" fill="#002b36"/>
+    <rect x="344" y="256" width="22" height="22" rx="6" fill="#b58900"/>
+    <rect x="374" y="256" width="22" height="22" rx="6" fill="#cb4b16"/>
+    <rect x="404" y="256" width="22" height="22" rx="6" fill="#dc322f"/>
+    <rect x="434" y="256" width="22" height="22" rx="6" fill="#d33682"/>
+    <rect x="464" y="256" width="22" height="22" rx="6" fill="#6c71c4"/>
+    <rect x="494" y="256" width="22" height="22" rx="6" fill="#268bd2"/>
+    <rect x="524" y="256" width="22" height="22" rx="6" fill="#2aa198"/>
+    <rect x="554" y="256" width="22" height="22" rx="6" fill="#859900"/>
+  </g>
+</svg>

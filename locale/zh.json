@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Solarized 护眼主题",
+    "description": "为整个应用换上 Solarized 配色，并提高了文字、边框和状态色的对比度，适合在明亮环境下长时间使用，桌面版（Desktop app）与 Web GUI 通用。「设置 → 通用设置 → 外观」仍决定模式：切到深色会自动换成对应的 Solarized 深色配色，选「跟随系统」则随系统切换。只有启用本插件时才套用这套配色，在「插件」页关掉即可恢复内置配色。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,41 @@
+NOTICE
+======
+
+dsh-plugin-solarized-eyecare
+Copyright (c) 2026 Jiawei Li
+
+This project is an unofficial community theme plugin for DeepSeek Harness and is
+licensed under the MIT License. See LICENSE for the full license text. This
+NOTICE file records third-party attributions and trademark statements; it does
+not modify the LICENSE.
+
+Third-party attributions
+------------------------
+
+1. Solarized
+   The Solarized color palette is (c) Ethan Schoonover and is distributed under
+   the MIT License.
+   https://ethanschoonover.com/solarized/
+
+2. Selenized
+   The contrast targets used when tuning this palette were informed by the
+   WCAG contrast analysis published with Selenized, (c) Jan Warchol, MIT
+   License.
+   https://github.com/jan-warchol/selenized
+
+3. Solarized high-contrast ports
+   The higher-contrast accent values used by this plugin were cross-checked
+   against publicly available Solarized high-contrast ports, including
+   bbatsov/solarized-emacs (GPL-3.0-or-later).
+   https://github.com/bbatsov/solarized-emacs
+
+   This plugin contains no code from bbatsov/solarized-emacs or from any other
+   third-party project. Only numeric color values (hex codes) were referenced;
+   all implementation code in this repository is original to this project.
+
+Trademarks
+----------
+
+"DeepSeek" and "DeepSeek Harness" are trademarks of their respective owners.
+This project is an unofficial community plugin and has no affiliation with,
+endorsement by, or sponsorship from DeepSeek.

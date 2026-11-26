@@ -155,3 +155,9 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Plugin project additions
+node_modules/
+*.log
+.DS_Store
+.plugin-market-cache/

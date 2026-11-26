@@ -1,0 +1,62 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Regenerate the theme and fail on a diff
+        run: npm run check
+      - name: Validate the plugin index
+        run: |
+          if [ ! -f docs/index.json ]; then
+            echo "docs/index.json does not exist yet; skipping index validation."
+            exit 0
+          fi
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const fail = (message) => {
+              console.error(`docs/index.json: ${message}`);
+              process.exit(1);
+            };
+            const raw = readFileSync("docs/index.json", "utf8");
+            let index;
+            try {
+              index = JSON.parse(raw);
+            } catch (error) {
+              fail(`not valid JSON (${error.message})`);
+            }
+            if (index.format !== 1) fail(`format must be 1, got ${JSON.stringify(index.format)}`);
+            if (!Array.isArray(index.plugins) || index.plugins.length === 0) {
+              fail("plugins must be a non-empty array");
+            }
+            for (const plugin of index.plugins) {
+              if (!plugin || typeof plugin.name !== "string" || plugin.name.length === 0) {
+                fail("every plugin needs a non-empty name");
+              }
+              if (!Array.isArray(plugin.versions) || plugin.versions.length === 0) {
+                fail(`plugin ${plugin.name}: versions must be a non-empty array`);
+              }
+              for (const version of plugin.versions) {
+                if (!version || !version.source || version.source.type !== "git") {
+                  fail(`plugin ${plugin.name}: every version needs source.type "git"`);
+                }
+                if (typeof version.source.url !== "string" || version.source.url.length === 0) {
+                  fail(`plugin ${plugin.name}: every version needs source.url`);
+                }
+              }
+            }
+            console.log(`docs/index.json is valid (${index.plugins.length} plugin(s)).`);
+          '

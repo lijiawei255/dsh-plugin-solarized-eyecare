@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <clipPath id="se-screen"><rect x="4.75" y="6.75" width="26.5" height="18.5" rx="3"/></clipPath>
+    <mask id="se-moon-cut">
+      <rect width="36" height="36" fill="#fff"/>
+      <circle cx="26.6" cy="11.7" r="2.5" fill="#000"/>
+    </mask>
+  </defs>
+  <g clip-path="url(#se-screen)">
+    <rect x="4.75" y="6.75" width="13.25" height="18.5" fill="#fdf6e3"/>
+    <rect x="18" y="6.75" width="13.25" height="18.5" fill="#073642"/>
+  </g>
+  <rect x="4.75" y="6.75" width="26.5" height="18.5" rx="3" fill="none" stroke="#93a1a1" stroke-width="1.6"/>
+  <circle cx="11.6" cy="13.2" r="2.6" fill="#b58900"/>
+  <circle cx="25" cy="13.2" r="2.9" fill="#eee8d5" mask="url(#se-moon-cut)"/>
+  <path d="M16.1 25.4h3.8l1.1 2.6h-6z" fill="#657b83"/>
+  <rect x="12.4" y="27.9" width="11.2" height="1.7" rx="0.85" fill="#586e75"/>
+</svg>
