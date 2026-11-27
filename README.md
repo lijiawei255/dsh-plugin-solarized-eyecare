@@ -4,9 +4,11 @@
 
 A whole-application, eye-care Solarized theme for DeepSeek Harness: it paints every surface with the [Solarized](https://ethanschoonover.com/solarized/) palette, corrects the famously low-contrast text and accents that make Solarized hard to read, and follows your Appearance setting automatically. One installation covers the **Desktop app and the Web GUI**.
 
-![Illustration: the app beside itself, Solarized light on the left and Solarized dark on the right, with the palette below](docs/preview.svg)
+| Light | Dark |
+| --- | --- |
+| ![DeepSeek Harness in the Solarized light palette: cream canvas, dark teal text and a Solarized blue send button](docs/screenshot-light.png) | ![DeepSeek Harness in the Solarized dark palette: deep teal canvas, muted light text and a Solarized blue send button](docs/screenshot-dark.png) |
 
-> The image above is `docs/preview.svg`, an **illustration** of the light and dark palettes side by side — it is not a screenshot of the running application. Photographic screenshots will be added when available.
+> Screenshots taken from the running Desktop app; the Web GUI renders the same client. The palette overview illustration is in [`docs/preview.svg`](docs/preview.svg).
 
 ## Features
 
@@ -104,7 +106,8 @@ See [NOTICE](NOTICE) for the full attribution and trademark statements. NOTICE d
 - `cordis.patch.yml` — inserts the single `solarized-eyecare` row.
 - `locale/en.json`, `locale/zh.json` — Plugin Manager title and description.
 - `icon.svg` — plugin icon.
-- `docs/` — the feature image used on the bundle detail page, plus `.nojekyll` and the generated plugin index.
+- `docs/` — light and dark screenshots, the palette illustration, the detail-page markdown, plus `.nojekyll` and the generated plugin index.
+- `screenshots.json` — declares the light and dark screenshots for storefronts (dsh-market and the awesome list).
 - `design/` — palette definition, WCAG checks, and the generator that writes `client.js` and `design/tokens.json` (development source; not shipped).
 - `scripts/update-index.mjs` — regenerates `docs/index.json` and the index icon.
 

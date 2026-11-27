@@ -1,1 +1,5 @@
-![并排展示的应用界面：左侧为 Solarized 浅色，右侧为 Solarized 深色，下方为调色板](preview.svg)
+![Solarized 浅色界面](screenshot-light.png)
+
+![Solarized 深色界面](screenshot-dark.png)
+
+![调色板示意图：Solarized 浅色与深色对比](preview.svg)

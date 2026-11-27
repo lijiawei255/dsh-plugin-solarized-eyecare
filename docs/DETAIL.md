@@ -1,1 +1,5 @@
-![The app beside itself: Solarized light on the left and Solarized dark on the right, with the palette below](preview.svg)
+![DeepSeek Harness in the Solarized light palette](screenshot-light.png)
+
+![DeepSeek Harness in the Solarized dark palette](screenshot-dark.png)
+
+![Palette overview: Solarized light and dark side by side](preview.svg)

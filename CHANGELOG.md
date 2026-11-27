@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Real light and dark screenshots (`docs/screenshot-light.png`,
+  `docs/screenshot-dark.png`) embedded in both READMEs and the detail page, and
+  declared in `screenshots.json` for dsh-market / awesome storefronts.
+
 ## [1.0.0] - 2026-11-27
 
 ### Added

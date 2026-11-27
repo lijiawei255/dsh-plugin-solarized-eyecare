@@ -39,6 +39,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
+    "screenshots.json",
     "icon.svg",
     "NOTICE",
     "README.md",

@@ -4,9 +4,11 @@
 
 一款面向整个应用的 Solarized 护眼主题：把 DeepSeek Harness 的每个界面都换成 [Solarized](https://ethanschoonover.com/solarized/) 配色，修正 Solarized 出了名的低对比度文字与强调色，并跟随你的外观设置自动切换。一次安装即可覆盖 **桌面版与 Web GUI**。
 
-![插图：应用并排展示，左侧 Solarized 浅色，右侧 Solarized 深色，下方为调色板](docs/preview.svg)
+| 浅色 | 深色 |
+| --- | --- |
+| ![DeepSeek Harness Solarized 浅色界面：奶油色画布、深青色文字与 Solarized 蓝色发送按钮](docs/screenshot-light.png) | ![DeepSeek Harness Solarized 深色界面：深青色画布、柔和的浅色文字与 Solarized 蓝色发送按钮](docs/screenshot-dark.png) |
 
-> 上图是 `docs/preview.svg`，为浅色与深色配色并排展示的**插图**，并非运行中应用的截图。真实截图会在可用后补充。
+> 截图来自运行中的桌面版；Web GUI 渲染的是同一个客户端。调色板示意图见 [`docs/preview.svg`](docs/preview.svg)。
 
 ## 特性
 
@@ -104,7 +106,8 @@ https://lijiawei255.github.io/dsh-plugin-solarized-eyecare/index.json
 - `cordis.patch.yml` —— 插入唯一的 `solarized-eyecare` 行。
 - `locale/en.json`、`locale/zh.json` —— 插件管理器中显示的名称与描述。
 - `icon.svg` —— 插件图标。
-- `docs/` —— 详情页使用的特性插图，以及 `.nojekyll` 与生成的插件索引。
+- `docs/` —— 浅色/深色截图、调色板插图、详情页 markdown，以及 `.nojekyll` 与生成的插件索引。
+- `screenshots.json` —— 声明浅色/深色截图，供商店（dsh-market 与 awesome 列表）展示。
 - `design/` —— 调色板定义、WCAG 检查，以及生成 `client.js` 与 `design/tokens.json` 的生成器（开发用源码，不随包发布）。
 - `scripts/update-index.mjs` —— 重新生成 `docs/index.json` 与索引图标。
 
