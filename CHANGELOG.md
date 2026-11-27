@@ -7,11 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-11-27
+
 ### Added
 
 - Real light and dark screenshots (`docs/screenshot-light.png`,
   `docs/screenshot-dark.png`) embedded in both READMEs and the detail page, and
   declared in `screenshots.json` for dsh-market / awesome storefronts.
+
+### Changed
+
+- Ship the screenshots and `screenshots.json` in the package `files` list, so
+  the plugin detail page and storefronts keep them after installation.
 
 ## [1.0.0] - 2026-11-27
 
@@ -31,5 +38,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   checks + `client.js`), `scripts/update-index.mjs` (generates the index), and a
   read-only GitHub Actions check workflow.
 
-[Unreleased]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/releases/tag/v1.0.0
