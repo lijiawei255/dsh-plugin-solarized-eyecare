@@ -23,12 +23,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1795719736,
+          "version": "1.0.1",
+          "publishTimestamp": 1795786708,
           "source": {
             "type": "git",
             "url": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare.git",
-            "commit": "95f82aa3cac98c70d0598667d2fe59c65fb5992e"
+            "commit": "1fd1591a519502302dbb7693e767c4dd83a5fd24"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
