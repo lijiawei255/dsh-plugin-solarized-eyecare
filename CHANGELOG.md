@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-24
+
+### Added
+
+- Compatible with DeepSeek Harness 0.4.0-alpha.1 (`engines.dsh: ^0.4.0-alpha.1`).
+- Solarized mappings for eight color tokens added in DSH 0.4: selected appearance-card fill and border, shared label shimmer, turn-trigger notice background and hover, illustration inset and shadow, and the file-upload progress track.
+- Thirteen additional WCAG contrast checks for the new surfaces (88 total).
+
+### Changed
+
+- The theme now covers 180 semantic color tokens (up from 172).
+- Kept DSH's black presentation-stage backdrop, built-in near-opaque macOS menu fallback, elevation, shadows, blur, fonts and layout untouched: these are not themed color surfaces.
+- Updated both READMEs for the new compatibility range, coverage and token count.
+
 ## [1.0.1] - 2026-11-27
 
 ### Added
@@ -38,6 +52,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   checks + `client.js`), `scripts/update-index.mjs` (generates the index), and a
   read-only GitHub Actions check workflow.
 
-[Unreleased]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/lijiawei255/dsh-plugin-solarized-eyecare/releases/tag/v1.0.0

@@ -14,7 +14,7 @@
 window.__ModuleLoader__.load({
   id: '@lijiawei255/dsh-plugin-solarized-eyecare',
   factory() {
-    // 172 semantic tokens, each with one value per palette mode.
+    // 180 semantic tokens, each with one value per palette mode.
     const TOKENS = {
   "--dsw-alias-bg-base": { light: "#fdf6e3", dark: "#002b36" },
   "--dsw-alias-bg-layer-1": { light: "#fdf6e3", dark: "#073642" },
@@ -23,6 +23,8 @@ window.__ModuleLoader__.load({
   "--dsw-alias-bg-overlay": { light: "#f1ead5", dark: "#1b5460" },
   "--dsw-alias-bg-module-platform": { light: "#f2ebd6", dark: "#10414e" },
   "--dsw-alias-bg-multi-select": { light: "#f2ebd6", dark: "#0b3a47" },
+  "--dsw-alias-appearance-selected-fill": { light: "#eee8d5", dark: "#1b4652" },
+  "--dsw-alias-appearance-selected-border": { light: "#1a6ea0", dark: "#62b3fa" },
   "--dsw-alias-bg-skeleton": { light: "rgba(0, 43, 54, 0.05)", dark: "rgba(253, 246, 227, 0.08)" },
   "--dsw-alias-bg-mask-drop": { light: "rgba(253, 246, 227, 0.72)", dark: "rgba(0, 30, 38, 0.72)" },
   "--dsw-alias-bg-document-preview": { light: "#f2ebd6", dark: "#001f28" },
@@ -48,6 +50,7 @@ window.__ModuleLoader__.load({
   "--dsw-alias-link": { light: "#005ca3", dark: "#62b3fa" },
   "--dsw-alias-label-deep-diving": { light: "#1a6f78", dark: "#7fcabf" },
   "--dsw-alias-label-deep-diving-shimmer": { light: "rgba(38, 139, 210, 0.42)", dark: "#8fd0ea" },
+  "--dsw-alias-label-shimmer": { light: "rgba(0, 43, 54, 0.28)", dark: "rgba(253, 246, 227, 0.40)" },
   "--dsw-alias-menu-icon": { light: "#3f5c63", dark: "#a5b3ad" },
   "--dsw-alias-border-l1": { light: "rgba(0, 43, 54, 0.06)", dark: "rgba(253, 246, 227, 0.07)" },
   "--dsw-alias-border-l2": { light: "rgba(0, 43, 54, 0.10)", dark: "rgba(253, 246, 227, 0.11)" },
@@ -95,6 +98,8 @@ window.__ModuleLoader__.load({
   "--dsw-alias-state-warn-tertiary": { light: "#f3ead2", dark: "#2c2a1c" },
   "--dsw-alias-state-done-primary": { light: "#2e3795", dark: "#949ae8" },
   "--dsw-alias-state-idle-primary": { light: "#bdb8a3", dark: "#4c6a70" },
+  "--dsw-alias-turn-trigger-bg": { light: "#f8f1df", dark: "#0b3a47" },
+  "--dsw-alias-turn-trigger-bg-hover": { light: "#f4edd9", dark: "#10414e" },
   "--dsw-alias-code-diff-added": { light: "rgba(86, 112, 0, 0.12)", dark: "rgba(163, 183, 78, 0.15)" },
   "--dsw-alias-code-diff-deleted": { light: "rgba(162, 0, 6, 0.10)", dark: "rgba(242, 116, 98, 0.15)" },
   "--dsw-alias-file-diff-added-bg": { light: "#e9f0dd", dark: "#10332c" },
@@ -136,6 +141,8 @@ window.__ModuleLoader__.load({
   "--dsw-alias-illustration-background": { light: "#f6efdb", dark: "#073642" },
   "--dsw-alias-illustration-backing": { light: "#c9c4ae", dark: "#0f3f4b" },
   "--dsw-alias-illustration-detail": { light: "#c9c4ae", dark: "#6d8b8c" },
+  "--dsw-alias-illustration-inset": { light: "#e7e0c9", dark: "#0f3f4b" },
+  "--dsw-alias-illustration-shadow": { light: "#e7e0c9", dark: "#0f3f4b" },
   "--dsw-alias-illustration-surface": { light: "#e7e0c9", dark: "#134551" },
   "--dsw-alias-scrollbar-bg-l1": { light: "#d9d3ba", dark: "#2b4a51" },
   "--dsw-alias-scrollbar-bg-l2": { light: "#d9d3ba", dark: "#2b4a51" },
@@ -161,6 +168,7 @@ window.__ModuleLoader__.load({
   "--dsw-specific-sidebar-nav-item-active-accent": { light: "#dfe9e4", dark: "#0b3a47" },
   "--dsw-specific-sidebar-right-flash": { light: "#1a6ea0", dark: "#f2ecd9" },
   "--dsw-specific-input-major": { light: "#fdf9ee", dark: "#0d3d49" },
+  "--dsw-specific-file-upload-track": { light: "rgba(0, 43, 54, 0.08)", dark: "rgba(253, 246, 227, 0.08)" },
   "--dsw-specific-login-input": { light: "#f6efdb", dark: "#00252e" },
   "--dsw-specific-selector": { light: "#f0e9d2", dark: "#0d3d49" },
   "--dsw-specific-tip": { light: "#f0e9d2", dark: "#10414e" },

@@ -12,9 +12,9 @@ A whole-application, eye-care Solarized theme for DeepSeek Harness: it paints ev
 
 ## Features
 
-- **Whole-application coverage** — 172 semantic color tokens: canvas and layers, text tiers, borders, buttons and inputs, menus, toasts and tooltips, code blocks and syntax highlighting, diffs, the JSON tree, charts, hover cards and file-type glyphs.
+- **Whole-application coverage** — 180 semantic color tokens: canvas and layers, text tiers, borders, buttons and inputs, menus, toasts and tooltips, code blocks and syntax highlighting, diffs, the JSON tree, charts, hover cards, appearance cards, turn-trigger notices, upload tracks and file-type glyphs.
 - **Light, dark, and system** — every token carries both a light and a dark value, so **Settings → General → Appearance** still decides the mode; `System` follows the OS, and switching repaints immediately. The plugin never writes your saved preference.
-- **Higher contrast, still Solarized** — the "Solarized High Contrast" accent corrections plus a deliberately tuned 5–7.5:1 text ladder, guarded by 73 WCAG contrast checks (light and dark) that run in CI.
+- **Higher contrast, still Solarized** — the "Solarized High Contrast" accent corrections plus a deliberately tuned 5–7.5:1 text ladder, guarded by 88 WCAG contrast checks (light and dark) that run in CI.
 - **No network, no data, no model requests** — the whole plugin is one client-side token override layer. It sends nothing, stores nothing, makes no model calls, and never touches the DOM or your settings.
 - **Off means off** — disable the plugin (or unload its client row) and the built-in palette returns exactly.
 
@@ -24,7 +24,8 @@ Works in the **DeepSeek Harness Desktop app and the Web GUI** alike: the Desktop
 
 `dsh.client.platform: "web"` in `package.json` names that shared browser client. It is a required manifest field of the shared client — **not** a Web-only limitation.
 
-- Built and verified against DeepSeek Harness **0.2.2-rc.5**; `engines.dsh` is `>=0.2.2-rc.5 <0.3.0`.
+- Built and verified against DeepSeek Harness **0.4.0-alpha.1**; `engines.dsh` is `^0.4.0-alpha.1`.
+- DSH 0.4 additions are covered: selected appearance-card fill/border, label shimmer, turn-trigger surfaces, illustration inset/shadow and file-upload track. The presentation-stage backdrop stays black by design; elevation, shadows, blur, fonts and layout are inherited unchanged.
 - If a future DSH release renames or removes a token, that single token silently falls back to the built-in value: this affects appearance only and never breaks rendering.
 - Seven private `--dsw-static-*` color values are overridden because the shell's file-type glyphs consume them directly; they affect only those icons.
 - If an already-open page keeps the palette after the plugin is unloaded, reload the page once — client modules are unloaded on reload.
@@ -44,7 +45,7 @@ Works in the **DeepSeek Harness Desktop app and the Web GUI** alike: the Desktop
 | Hover cards | Dark in both modes (the surface design keeps dark), with re-tuned ink |
 | Diffs, JSON tree, charts, file-type glyphs | Recolored onto the Solarized accents |
 
-172 token overrides and 73 WCAG contrast checks (light and dark) all pass the project's targets. A few targets are intentionally below AA because the surface is an icon (≥3:1) or a secondary hint (≥4:1); every primary reading surface is AA or better, mostly 5–7.5:1. Nothing outside color tokens is touched: fonts, sizes, radii, shadows, motion and layout stay at their built-in values.
+180 token overrides and 88 WCAG contrast checks (light and dark) all pass the project's targets. A few targets are intentionally below AA because the surface is an icon (≥3:1) or a secondary hint (≥4:1); every primary reading surface is AA or better, mostly 5–7.5:1. Nothing outside color tokens is touched: fonts, sizes, radii, shadows, motion and layout stay at their built-in values.
 
 ## Installation
 
@@ -114,7 +115,7 @@ See [NOTICE](NOTICE) for the full attribution and trademark statements. NOTICE d
 ## Development
 
 ```sh
-node design/generate.mjs   # print the 73/73 contrast report, write client.js + token dumps
+node design/generate.mjs   # print the 88/88 contrast report, write client.js + token dumps
 npm run check              # regenerate and fail if any generated file changed
 npm run build              # alias for node design/generate.mjs
 node scripts/update-index.mjs --commit <sha>   # regenerate docs/index.json (defaults to HEAD)

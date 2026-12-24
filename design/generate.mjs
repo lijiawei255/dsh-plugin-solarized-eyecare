@@ -101,6 +101,9 @@ const T = {
   '--dsw-alias-bg-overlay': [L.overlay, D.overlay],
   '--dsw-alias-bg-module-platform': ['#f2ebd6', D.bgRaised3],
   '--dsw-alias-bg-multi-select': ['#f2ebd6', D.bgRaised2],
+  // DSH 0.4 appearance cards use these two tokens for the selected cube.
+  '--dsw-alias-appearance-selected-fill': [SOLARIZED.base2, '#1b4652'],
+  '--dsw-alias-appearance-selected-border': [L.accentBlue, D.link],
   '--dsw-alias-bg-skeleton': ['rgba(0, 43, 54, 0.05)', 'rgba(253, 246, 227, 0.08)'],
   '--dsw-alias-bg-mask-drop': ['rgba(253, 246, 227, 0.72)', 'rgba(0, 30, 38, 0.72)'],
   '--dsw-alias-bg-document-preview': ['#f2ebd6', '#001f28'],
@@ -128,6 +131,8 @@ const T = {
   '--dsw-alias-link': [L.link, D.link],
   '--dsw-alias-label-deep-diving': ['#1a6f78', '#7fcabf'],
   '--dsw-alias-label-deep-diving-shimmer': ['rgba(38, 139, 210, 0.42)', '#8fd0ea'],
+  // Shared text-shimmer overlay (0.4); tuned to Solarized ink instead of pure black/white.
+  '--dsw-alias-label-shimmer': ['rgba(0, 43, 54, 0.28)', 'rgba(253, 246, 227, 0.40)'],
   '--dsw-alias-menu-icon': ['#3f5c63', '#a5b3ad'],
 
   // Borders
@@ -183,6 +188,9 @@ const T = {
   '--dsw-alias-state-warn-tertiary': ['#f3ead2', '#2c2a1c'],
   '--dsw-alias-state-done-primary': [L.accentViolet, D.accentViolet],
   '--dsw-alias-state-idle-primary': ['#bdb8a3', '#4c6a70'],
+  // Turn-trigger notice surfaces (0.4): readable tertiary text in both modes.
+  '--dsw-alias-turn-trigger-bg': [L.bgRaised, D.bgRaised2],
+  '--dsw-alias-turn-trigger-bg-hover': [L.bgSunken, D.bgRaised3],
   '--dsw-alias-code-diff-added': ['rgba(86, 112, 0, 0.12)', 'rgba(163, 183, 78, 0.15)'],
   '--dsw-alias-code-diff-deleted': ['rgba(162, 0, 6, 0.10)', 'rgba(242, 116, 98, 0.15)'],
   '--dsw-alias-file-diff-added-bg': ['#e9f0dd', '#10332c'],
@@ -234,6 +242,9 @@ const T = {
   '--dsw-alias-illustration-background': ['#f6efdb', D.bgRaised],
   '--dsw-alias-illustration-backing': ['#c9c4ae', '#0f3f4b'],
   '--dsw-alias-illustration-detail': ['#c9c4ae', '#6d8b8c'],
+  // 0.4 illustration layers: the inset and shadow follow the back layer.
+  '--dsw-alias-illustration-inset': ['#e7e0c9', '#0f3f4b'],
+  '--dsw-alias-illustration-shadow': ['#e7e0c9', '#0f3f4b'],
   '--dsw-alias-illustration-surface': ['#e7e0c9', '#134551'],
 
   // Scrollbar
@@ -269,9 +280,19 @@ const T = {
   '--dsw-specific-sidebar-nav-item-active-accent': ['#dfe9e4', D.bgRaised2],
   '--dsw-specific-sidebar-right-flash': [L.accentBlue, D.cream],
   '--dsw-specific-input-major': [L.paper, '#0d3d49'],
+  '--dsw-specific-file-upload-track': ['rgba(0, 43, 54, 0.08)', 'rgba(253, 246, 227, 0.08)'],
   '--dsw-specific-login-input': ['#f6efdb', '#00252e'],
   '--dsw-specific-selector': ['#f0e9d2', '#0d3d49'],
   '--dsw-specific-tip': ['#f0e9d2', D.bgRaised3],
+
+  // Deliberately not overridden:
+  // - --dsw-alias-bg-presentation-stage stays black: it is the slideshow
+  //   backdrop, not a themed application surface (also fixed by DSH 0.4).
+  // - --dsw-specific-menu stays inherited: on Windows/Web it already follows
+  //   our --dsw-menu-surface-fill; on macOS the built-in near-opaque fallback
+  //   must remain for vibrancy. Overriding it here would erase that distinction.
+  // - Elevation, shadow, blur, font and layout tokens are not colors and stay
+  //   with the application's design system.
 
   // Onboarding / login accent
   '--dsw-alias-onboarding-accent': [L.accentBlue, D.link],
@@ -392,6 +413,22 @@ const checks = [
   [D.inkSecondary, '#10414e', 4.5, 'dark secondary ink on module surface'],
   [D.inkTertiary, D.bgRaised, 4.2, 'dark tertiary ink on code block'],
   [L.inkTertiary, SOLARIZED.base2, 4.0, 'light tertiary ink on code block'],
+  // DSH 0.4 surfaces: appearance cards, turn-trigger notices and upload track.
+  [L.accentBlue, SOLARIZED.base2, 3.0, 'light appearance selected border (non-text)'],
+  [D.link, '#1b4652', 3.0, 'dark appearance selected border (non-text)'],
+  [D.ink, '#1b4652', 5.0, 'dark primary text on appearance selected fill'],
+  [L.ink, L.bgRaised, 6.5, 'light primary text on turn-trigger surface'],
+  [L.inkSecondary, L.bgRaised, 4.5, 'light secondary text on turn-trigger surface'],
+  [L.inkTertiary, L.bgRaised, 4.2, 'light tertiary text on turn-trigger surface'],
+  [L.ink, L.bgSunken, 6.0, 'light primary text on hovered turn-trigger surface'],
+  [L.inkSecondary, L.bgSunken, 4.5, 'light secondary text on hovered turn-trigger surface'],
+  [L.inkTertiary, L.bgSunken, 4.2, 'light tertiary text on hovered turn-trigger surface'],
+  [D.ink, D.bgRaised2, 5.5, 'dark primary text on turn-trigger surface'],
+  [D.inkSecondary, D.bgRaised2, 5.0, 'dark secondary text on turn-trigger surface'],
+  [D.inkTertiary, D.bgRaised2, 4.5, 'dark tertiary text on turn-trigger surface'],
+  [D.ink, D.bgRaised3, 5.0, 'dark primary text on hovered turn-trigger surface'],
+  [D.inkSecondary, D.bgRaised3, 4.5, 'dark secondary text on hovered turn-trigger surface'],
+  [D.inkTertiary, D.bgRaised3, 4.3, 'dark tertiary text on hovered turn-trigger surface'],
   [SOLARIZED.base2 === '' ? '' : '#1f7ab0', L.bg, 2.5, 'light code file glyph'],
   ['#62b3fa', D.bg, 2.5, 'dark code file glyph'],
 ];

@@ -1,6 +1,6 @@
 {
   "name": "@lijiawei255/dsh-plugin-solarized-eyecare",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Solarized eye-care palette for DeepSeek Harness (Desktop app and Web GUI), with higher-contrast tuning and automatic light/dark matching.",
   "type": "module",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "color-scheme"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0"
+    "dsh": "^0.4.0-alpha.1"
   },
   "scripts": {
     "build": "node design/generate.mjs",
